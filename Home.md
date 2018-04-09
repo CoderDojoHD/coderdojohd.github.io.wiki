@@ -1,0 +1,12 @@
+# Welcome to the coderdojohd.github.io wiki!
+
+## A structure will be given later
+
+And here are some links we used in our communication so far:
+[TD - 11.03.2018]: 
+* https://crowdin.com/profile/coderdojo 
+  <br>-> Das scheinen mir Übersetzungen der „offiziellen“ CoderDojo Foundation Dokumente zu sein.
+* http://kata.coderdojo.com/wiki/KataDeutsche:Scratch 
+  <br>-> Liste mit Links zu deutschen Scratch Inhalten
+* http://epic-stuff.de/scratch-karten-auf-deutsch/ 
+  <br>-> Hier hat sich jemand die Mühe gemacht, Scratch Lernkarten des MIT ins Deutsche zu übersetzen
