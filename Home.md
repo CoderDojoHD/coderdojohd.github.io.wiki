@@ -2,7 +2,8 @@
 
 ## A structure will be given later
 
-And here are some links we used in our communication so far:
+### And here are some links we used in our communication so far:
+
 [TD - 11.03.2018]: 
 * https://crowdin.com/profile/coderdojo 
   <br>-> Das scheinen mir Übersetzungen der „offiziellen“ CoderDojo Foundation Dokumente zu sein.
