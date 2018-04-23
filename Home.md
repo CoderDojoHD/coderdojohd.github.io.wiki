@@ -1,9 +1,8 @@
 # Welcome to the coderdojohd.github.io wiki!
 
 ## Wichtige Infos:
-Coderdojohd Mailing Liste
-Coderdojohd@raumzeitlabor.de
-https://lists.raumzeitlabor.de/listinfo/coderdojohd
+Coderdojohd Mailing Liste: Coderdojohd@raumzeitlabor.de
+Infos: https://lists.raumzeitlabor.de/listinfo/coderdojohd
 
 ### And here are some links we used in our communication so far:
 [KV - 05.04.2018]:
