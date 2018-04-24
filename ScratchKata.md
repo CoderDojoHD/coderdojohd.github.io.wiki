@@ -26,7 +26,7 @@ Folgende Projektvorschläge können den Ninjas zur Auswahl angeboten werden:
 
 ### Anfänger Badge
 
-Sie dazu die eigene Seite [Badges---Zertifikate---Wissenstand] (/Badges---Zertifikate---Wissensstand)
+Sie dazu die eigene Seite [Badges---Zertifikate---Wissenstand](/Badges---Zertifikate---Wissensstand)
 
 ## Fortgeschrittene
 
