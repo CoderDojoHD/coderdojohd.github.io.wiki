@@ -26,12 +26,33 @@ Folgende Projektvorschläge können den Ninjas zur Auswahl angeboten werden:
 
 ### Anfänger Badge
 
-Sie dazu die eigene Seite [Badges---Zertifikate---Wissenstand](/Badges---Zertifikate---Wissensstand)
+Sie dazu die eigene Seite [Badges---Zertifikate---Wissenstand](https://github.com/CoderDojoHD/coderdojohd.github.io/wiki/Badges---Zertifikate---Wissensstand)
 
-## Fortgeschrittene
+## Fortgeschrittene und "Experten"
 
-Ninjas, die bereits mehrmals an einem Dojo teilgenommen haben sollten **motiviert und darin
-unterstützt werden**, eigene Projektideen zu entwickeln.
+Ninjas, die bereits mehrmals an einem Dojo teilgenommen haben und Ihr Scratch Wissen vertiefen wollen
+sollten **motiviert und darin unterstützt werden**, eigene Projektideen zu entwickeln. Gute Ideen
+für Projekte gibt es hier:
+
+- <http://kata.coderdojo.com/wiki/Scratch_Path.>  
+  Die Inhalte für Fortgeschrittene und Experten sind mit 2 bzw. 3 Sternen markiert. Die Inhalte
+  sind allerdings in Englisch.
+
+- <https://coderdojo-linz.github.io/infos/uebungsbeispiele.html>  
+  Die sind nicht hinsichtlich Ihrer "Niveaustufe" markiert, müssten ggf. also vorher geprüft werden.
+
+Beide Listen sollten nur als Ideengeber verstanden werden. Gerade die Beschreibungen auf der Linzer
+Seite sind meines erachtens zu umfangreich und verführen die Ninjas zum Abschreiben und nicht zum
+selbermachen.
+
+Eine weiteres Projekt, für das auch eine einfache Beschreibung existiert, ist der [Space Shooter](https://coderdojohd.github.io/downloads/scratch-space-shooter-sushi-de.pdf).
+
+### Unterstützung der Ninjas
+
+Um auch Soft Skills wie Teamfähigkeit und Kreativität auszubilden sollten fortgeschrittene Ninjas in
+Gruppen zusammengefasst werden um gemeinsam Ihre Ideen auszutauschen und zu entwickeln. Eine gute
+Idee ist es auch, die Ninjas anzuleiten, den Aufbau des Programms vor der eigentlichen Programmierung
+gemeinsam auszuarbeiten und auf Papier zu bringen.
 
 ## Weitere Ressourcen
 
