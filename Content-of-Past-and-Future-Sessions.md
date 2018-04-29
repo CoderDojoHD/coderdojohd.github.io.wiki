@@ -1,3 +1,5 @@
+## CoderDojo HD 18#05 - Am Sonntag - 13.05.2018 von 10:00 bis 13:00 Uhr
+Link zu [HTML/CSS Anleitungen auf Deutsch](http://kata.coderdojo.com/wiki/KataDeutsche:HTML)
 ## CoderDojo HD 18#04 - Am Sonntag - 29.04.2018 von 10:00 bis 13:00 Uhr
 [KV - 08.04.2018]: 
 <br>Da wir noch nichts ins GitHub hochladen können, hier der Link zu meinem Dokument für **Konzept Variablen**:
