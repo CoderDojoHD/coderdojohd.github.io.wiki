@@ -1,3 +1,5 @@
+## Fragen und Ideen unter
+Link zum [Etherpad|(https://yourpart.eu/p/codederdojo-hd)
 ## CoderDojo HD 18#05 - Am Sonntag - 13.05.2018 von 10:00 bis 13:00 Uhr
 Link zu [HTML/CSS Anleitungen auf Deutsch](http://kata.coderdojo.com/wiki/KataDeutsche:HTML)
 ## CoderDojo HD 18#04 - Am Sonntag - 29.04.2018 von 10:00 bis 13:00 Uhr
