@@ -31,3 +31,17 @@ gestellt, indem er folgende Kernprinzipien erlernt hat:
 
 Das Wissen kann durch das Schreiben eines Programms nachgewiesen werden, in dem die oben genannten
 Prinzipien eingebaut sind.
+
+#### Fortgeschrittene
+
+Der Besitzer dieses Badges hat seine Kreativität und sein Wissen über Scratch unter Beweis
+gestellt, indem er folgende Kernprinzipien erlernt hat:
+
+* Das Zeichenstift-Werkzeug (Pen)
+* Verwenden und Aktualisieren von Variablen in Schleifen
+* Verwenden von "Wiederhole bis"-Schleifen (Repeat until)
+* Erhalten von Eingabewerten mit Frage-Blöcken (Ask)
+* Verwenden mehrere Listen und zugreifen auf die Listen mit Hilfe eines Index
+
+Das Wissen kann durch das Schreiben eines Programms nachgewiesen werden, in dem die oben genannten
+Prinzipien eingebaut sind.

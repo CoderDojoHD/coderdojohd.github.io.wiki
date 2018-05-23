@@ -4,7 +4,7 @@
 
 ### Mailing Liste
 
-Coderdojohd Mailing Liste: Coderdojohd@raumzeitlabor.de  
+Coderdojohd Mailing Liste: Coderdojohd@raumzeitlabor.de
 Infos: <https://lists.raumzeitlabor.de/listinfo/coderdojohd>
 
 ### Schreiben von Inhalten
@@ -16,7 +16,7 @@ wohler fühlen.
 
 ## Informationen für Mentoren
 
-Gut zu wissen: [The Ethos of Coderdojo](http://kata.coderdojo.com/images/6/62/CoderDojo-ECHO.pdf)  
+Gut zu wissen: [The Ethos of Coderdojo](http://kata.coderdojo.com/images/6/62/CoderDojo-ECHO.pdf)
 In diesem Dokument beschreibt die Coderdojo Foundation Ihre Vision und Ihre Vorstellungen für ein Dojo
 
 ### E-Learnings
@@ -34,11 +34,11 @@ solltet Ihr in Eurem Profil einen Eintrag "E-Learning" finden.
 ## And here are some links we used in our communication so far
 
 [KV - 05.04.2018]:
-* <https://www.anaconda.com/download/>  
+* <https://www.anaconda.com/download/>
   Ganz kurz in die Runde wegen Entwicklungsumgebung Python: an benutzt Anaconda. Sehr einfach und grafisch.
 
 [MN - 26.03.2018]:
-* <http://coderdojohd.github.io/inhalte.htm>  
+* <http://coderdojohd.github.io/inhalte.htm>
   Hier sammeln ich gerade die Inhalte, angefangen mit Scratch, nach und nach werden aber die
   weiteren Inhalte dazu kommen. Ich erwarte hier auch euren Zutun, in dem ihr die Links und
   wichtigen Punkte auf die jeweiligen Themen hinzufügt, in dem ihr auch die Seiten mit mir zusammen bearbeitet.
