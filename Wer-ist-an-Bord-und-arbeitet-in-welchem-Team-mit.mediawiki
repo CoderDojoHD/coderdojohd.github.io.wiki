@@ -1,0 +1,20 @@
+===  Liste der Mentoren ===
+* Holger Wittmann
+* Yan Wittmann
+* ... (bitte hier weitere Namen eintragen)
+
+=== Tabelle der Zuordnungen von Themen zu Mentoren ===
+{|
+!| Thema    
+!  Mentor      
+!  Co-Mentor 
+!  Wer kann das auch noch
+|-
+|  Scratch  || Torsten     || Holger    || eigentlich alle
+|-
+|  HTML     || ???         || ???       || Holger (Beginner)
+|-
+|  Python   || ???         || ???       || ???
+|-
+|  ???      || ???         || ???       || ???
+|}
