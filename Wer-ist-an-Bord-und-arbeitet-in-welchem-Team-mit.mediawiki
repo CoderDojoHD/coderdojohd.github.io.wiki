@@ -1,6 +1,9 @@
 ===  Liste der Mentoren ===
 * Holger Wittmann
 * Yan Wittmann
+* Stefan Mayer
+* Nicolas Weber
+* David Kirk
 * ... (bitte hier weitere Namen eintragen)
 
 === Tabelle der Zuordnungen von Themen zu Mentoren ===
@@ -10,13 +13,17 @@
 !  Co-Mentor 
 !  Wer kann das auch noch
 |-
-|  Scratch  || Torsten     || Holger    || eigentlich alle
+|  Scratch         || Torsten     || Holger    || eigentlich alle
 |-
-|  HTML     || ???         || ???       || Holger (Beginner)
+|  HTML            || ???         || ???       || Holger (Beginner)
 |-
-|  Minecraft|| Yan         || ???       || ???
+|  Minecraft       || Yan         || ???       || ???
 |-
-|  Python   || ???         || ???       || ???
+|  Python          || ???         || ???       || Stefan
 |-
-|  ???      || ???         || ???       || ???
+|  C++             || ???         || ???       || Stefan
+|-
+|  Konsole (bash)  || ???         || ???       || Stefan
+|-
+|  ???             || ???         || ???       || ???
 |}
