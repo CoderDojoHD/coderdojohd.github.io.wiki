@@ -4,6 +4,8 @@
 * Stefan Mayer
 * Nicolas Weber
 * David Kirk
+* Kevin Feuer
+* Torsten Dangel
 * ... (bitte hier weitere Namen eintragen)
 
 === Tabelle der Zuordnungen von Themen zu Mentoren ===
@@ -13,13 +15,13 @@
 !  Co-Mentor 
 !  Wer kann das auch noch
 |-
-|  Scratch         || Torsten     || Holger    || eigentlich alle
+|  Scratch         || Holger      || Torsten   || eigentlich alle
 |-
 |  HTML            || ???         || ???       || Holger (Beginner)
 |-
 |  Minecraft       || Yan         || ???       || ???
 |-
-|  Python          || ???         || ???       || Stefan
+|  Python          || Kevin       || Torsten   || Stefan
 |-
 |  C++             || ???         || ???       || Stefan
 |-
