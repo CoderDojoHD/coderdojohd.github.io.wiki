@@ -108,9 +108,9 @@ True
 - Ein Computer kann ausschließlich Zahlen verarbeiten.
 - Die Zahlen werden im Binärformat verarbeitet.
 
-<prep><code> 10011010 = 154
-00110110 = 54
-11010000 = 208
+<prep><code>10011010 = 154
+ 00110110 = 54
+ 11010000 = 208
 </prep></code>
 
 ### Binärcode
