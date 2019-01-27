@@ -1,5 +1,7 @@
 # Zeichenfolgen (Strings) in Python
 
+Link zu dieser Seite: https://bit.ly/2HM1FbR
+
 ## Allgemeines
 
 - Eine Zeichenfolge wird durch Zuweisung eines Textes zu einer Variable erzeugt
@@ -118,815 +120,146 @@ True
 - Jedem Zeichen wird eine Zahl zugewiesen
 - Groß- und Kleinbuchstaben haben unterschiedliche Codes
 - Bekannter Binärcode, der auf Computern zum Einsatz kommt: ASCII
+- In Python kann der Code zu einem Zeichen oder das Zeichen zu einem Code ermittelt werden
 
-<table>
+<pre><code>ord(Zeichen)
+chr(Zahl)
+</pre></code>
 
-<tbody><tr valign="top">
-<td>
-<table class="wikitable">
+#### ASCII Tabelle
 
-<tbody><tr class="hintergrundfarbe6">
-<th>Dez</th>
-<th>Hex</th>
-<th>Okt</th>
-<th>ASCII
-</th></tr>
-<tr>
-<td><i>0</i></td>
-<td>0x00</td>
-<td>000</td>
-<td>NUL
-</td></tr>
-<tr>
-<td><i>1</i></td>
-<td>0x01</td>
-<td>001</td>
-<td>SOH
-</td></tr>
-<tr>
-<td><i>2</i></td>
-<td>0x02</td>
-<td>002</td>
-<td>STX
-</td></tr>
-<tr>
-<td><i>3</i></td>
-<td>0x03</td>
-<td>003</td>
-<td>ETX
-</td></tr>
-<tr>
-<td><i>4</i></td>
-<td>0x04</td>
-<td>004</td>
-<td>EOT
-</td></tr>
-<tr>
-<td><i>5</i></td>
-<td>0x05</td>
-<td>005</td>
-<td>ENQ
-</td></tr>
-<tr>
-<td><i>6</i></td>
-<td>0x06</td>
-<td>006</td>
-<td>ACK
-</td></tr>
-<tr>
-<td><i>7</i></td>
-<td>0x07</td>
-<td>007</td>
-<td>BEL
-</td></tr>
-<tr>
-<td><i>8</i></td>
-<td>0x08</td>
-<td>010</td>
-<td>BS
-</td></tr>
-<tr>
-<td><i>9</i></td>
-<td>0x09</td>
-<td>011</td>
-<td>HT
-</td></tr>
-<tr>
-<td><i>10</i></td>
-<td>0x0A</td>
-<td>012</td>
-<td>LF
-</td></tr>
-<tr>
-<td><i>11</i></td>
-<td>0x0B</td>
-<td>013</td>
-<td>VT
-</td></tr>
-<tr>
-<td><i>12</i></td>
-<td>0x0C</td>
-<td>014</td>
-<td>FF
-</td></tr>
-<tr>
-<td><i>13</i></td>
-<td>0x0D</td>
-<td>015</td>
-<td>CR
-</td></tr>
-<tr>
-<td><i>14</i></td>
-<td>0x0E</td>
-<td>016</td>
-<td>SO
-</td></tr>
-<tr>
-<td><i>15</i></td>
-<td>0x0F</td>
-<td>017</td>
-<td>SI
-</td></tr>
-<tr>
-<td><i>16</i></td>
-<td>0x10</td>
-<td>020</td>
-<td>DLE
-</td></tr>
-<tr>
-<td><i>17</i></td>
-<td>0x11</td>
-<td>021</td>
-<td>DC1
-</td></tr>
-<tr>
-<td><i>18</i></td>
-<td>0x12</td>
-<td>022</td>
-<td>DC2
-</td></tr>
-<tr>
-<td><i>19</i></td>
-<td>0x13</td>
-<td>023</td>
-<td>DC3
-</td></tr>
-<tr>
-<td><i>20</i></td>
-<td>0x14</td>
-<td>024</td>
-<td>DC4
-</td></tr>
-<tr>
-<td><i>21</i></td>
-<td>0x15</td>
-<td>025</td>
-<td>NAK
-</td></tr>
-<tr>
-<td><i>22</i></td>
-<td>0x16</td>
-<td>026</td>
-<td>SYN
-</td></tr>
-<tr>
-<td><i>23</i></td>
-<td>0x17</td>
-<td>027</td>
-<td>ETB
-</td></tr>
-<tr>
-<td><i>24</i></td>
-<td>0x18</td>
-<td>030</td>
-<td>CAN
-</td></tr>
-<tr>
-<td><i>25</i></td>
-<td>0x19</td>
-<td>031</td>
-<td>EM
-</td></tr>
-<tr>
-<td><i>26</i></td>
-<td>0x1A</td>
-<td>032</td>
-<td>SUB
-</td></tr>
-<tr>
-<td><i>27</i></td>
-<td>0x1B</td>
-<td>033</td>
-<td>ESC
-</td></tr>
-<tr>
-<td><i>28</i></td>
-<td>0x1C</td>
-<td>034</td>
-<td>FS
-</td></tr>
-<tr>
-<td><i>29</i></td>
-<td>0x1D</td>
-<td>035</td>
-<td>GS
-</td></tr>
-<tr>
-<td><i>30</i></td>
-<td>0x1E</td>
-<td>036</td>
-<td>RS
-</td></tr>
-<tr>
-<td><i>31</i></td>
-<td>0x1F</td>
-<td>037</td>
-<td>US
-</td></tr></tbody></table>
-</td>
-<td>
-<table class="wikitable">
+| Bin.    | Hex. | Dez. | ASCII-Zeichen | Erläuterung                                                                                                                                                                                                            | Gruppe          |
+|---------|------|------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
+| 0000000 | 0    | 0    | NUL           | Das Nullzeichen fordert das Gerät auf, nichts zu tun. (Null)                                                                                                                                                           | Steuerzeichen   |
+| 0000001 | 1    | 1    | SOH           | Leitet eine Kopfzeile ein. (Start of Heading)                                                                                                                                                                          | Steuerzeichen   |
+| 0000010 | 2    | 2    | STX           | Beendet die Kopfzeile und markiert den Beginn einer Nachricht. (Start of Text)                                                                                                                                         | Steuerzeichen   |
+| 0000011 | 3    | 3    | ETX           | Zeigt das Ende der Nachricht an. (End of Text)                                                                                                                                                                         | Steuerzeichen   |
+| 0000100 | 4    | 4    | EOT           | Markiert das Ende der kompletten Übertragung. (End of Transmission)                                                                                                                                                    | Steuerzeichen   |
+| 0000101 | 5    | 5    | ENQ           | Eine Anfrage, die eine Rückmeldung fordert. (Enquiry)                                                                                                                                                                  | Steuerzeichen   |
+| 0000110 | 6    | 6    | ACK           | Gibt eine positive Antwort auf eine Anfrage. (Acknowledge)                                                                                                                                                             | Steuerzeichen   |
+| 0000111 | 7    | 7    | BEL           | Löst ein Tonsignal aus. (Bell)                                                                                                                                                                                         | Steuerzeichen   |
+| 0001000 | 8    | 8    | BS            | Lässt den Cursor einen Schritt zurück bewegen. (Backspace)                                                                                                                                                             | Steuerzeichen   |
+| 0001001 | 9    | 9    | TAB (HT)      | Ein horizontaler Tabulator, der den Cursor innerhalb einer Zeile zur nächsten vordefinierten Position bewegt. (Horizontal Tab)                                                                                         | Steuerzeichen   |
+| 0001010 | A    | 10   | LF            | Führt dazu, dass der Cursor in die nächste Zeile springt. (Line Feed)                                                                                                                                                  | Steuerzeichen   |
+| 0001011 | B    | 11   | VT            | Der vertikale Tabulator lässt den Cursor zu einer vordefinierten Zeile springen. (Vertical Tab)                                                                                                                        | Steuerzeichen   |
+| 0001100 | C    | 12   | FF            | Fordert einen Seitenumbruch. (Form Feed)                                                                                                                                                                               | Steuerzeichen   |
+| 0001101 | D    | 13   | CR            | Setzt den Cursor zurück an die erste Position der Zeile. (Carriage Return)                                                                                                                                             | Steuerzeichen   |
+| 0001110 | E    | 14   | SO            | Schaltet auf eine besondere Darstellung um. (Shift Out)                                                                                                                                                                | Steuerzeichen   |
+| 0001111 | F    | 15   | SI            | Schaltet die Darstellung zurück auf den normalen Zustand. (Shift In)                                                                                                                                                   | Steuerzeichen   |
+| 0010000 | 10   | 16   | DLE           | Die Bedeutung der nachfolgenden Zeichen wird verändert. (Data Link Escape)                                                                                                                                             | Steuerzeichen   |
+| 0010001 | 11   | 17   | DC1           | Steuerzeichen, die abhängig vom verwendeten Gerät vergeben werden, um spezifische Funktionen auszulösen. (Device Control)                                                                                              | Steuerzeichen   |
+| 0010010 | 12   | 18   | DC2           |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0010011 | 13   | 19   | DC3           |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0010100 | 14   | 20   | DC4           |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0010101 | 15   | 21   | NAK           | Negative Antwort auf eine Anfrage. (Negative Acknowledge)                                                                                                                                                              | Steuerzeichen   |
+| 0010110 | 16   | 22   | SYN           | Synchronisiert eine Datenübertragung, auch wenn keine Signale übertragen werden. (Synchronous Idle)                                                                                                                    | Steuerzeichen   |
+| 0010111 | 17   | 23   | ETB           | Markiert das Ende eines Übertragungsblockes. (End of Transmission Block)                                                                                                                                               | Steuerzeichen   |
+| 0011000 | 18   | 24   | CAN           | Macht klar, dass eine Übertragung fehlerhaft war und die Daten verworfen werden müssen. (Cancel)                                                                                                                       | Steuerzeichen   |
+| 0011001 | 19   | 25   | EM            | Zeigt das Ende des Speichermediums an. (End of Medium)                                                                                                                                                                 | Steuerzeichen   |
+| 0011010 | 1A   | 26   | SUB           | Ersatz für ein fehlerhaftes Zeichen. (Substitute)                                                                                                                                                                      | Steuerzeichen   |
+| 0011011 | 1B   | 27   | ESC           | Leitet eine Escape-Sequenz ein und gibt den folgenden Zeichen somit eine gesonderte Bedeutung. (Escape)                                                                                                                | Steuerzeichen   |
+| 0011100 | 1C   | 28   | FS            | Markiert die Trennung von logischen Datenblöcken und ist hierarchisch geordnet: File als größte, Unit als kleinste Einheit. (File Separator, Group Separator, Record Separator, Unit Separator)                        | Steuerzeichen   |
+| 0011101 | 1D   | 29   | GS            |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0011110 | 1E   | 30   | RS            |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0011111 | 1F   | 31   | US            |                                                                                                                                                                                                                        | Steuerzeichen   |
+| 0100000 | 20   | 32   | SP            | Leerzeichen (Space)                                                                                                                                                                                                    | Sonderzeichen   |
+| 0100001 | 21   | 33   | !             | Ausrufezeichen                                                                                                                                                                                                         | Sonderzeichen   |
+| 0100010 | 22   | 34   |               | Gerade Anführungszeichen oben                                                                                                                                                                                          | Sonderzeichen   |
+| 0100011 | 23   | 35   | #             | Doppelkreuz                                                                                                                                                                                                            | Sonderzeichen   |
+| 0100100 | 24   | 36   | $             | Dollarzeichen                                                                                                                                                                                                          | Sonderzeichen   |
+| 0100101 | 25   | 37   | %             | Prozentzeichen                                                                                                                                                                                                         | Sonderzeichen   |
+| 0100110 | 26   | 38   | &             | Kaufmännisches Und                                                                                                                                                                                                     | Sonderzeichen   |
+| 0100111 | 27   | 39   | '             | Apostroph                                                                                                                                                                                                              | Sonderzeichen   |
+| 0101000 | 28   | 40   | (             | Linke Klammer                                                                                                                                                                                                          | Sonderzeichen   |
+| 0101001 | 29   | 41   | )             | Rechte Klammer                                                                                                                                                                                                         | Sonderzeichen   |
+| 0101010 | 2A   | 42   | *             | Sternchen (Asterisk)                                                                                                                                                                                                   | Sonderzeichen   |
+| 0101011 | 2B   | 43   | +             | Pluszeichen                                                                                                                                                                                                            | Sonderzeichen   |
+| 0101100 | 2C   | 44   | ,             | Komma                                                                                                                                                                                                                  | Sonderzeichen   |
+| 0101101 | 2D   | 45   | -             | Bindestrich                                                                                                                                                                                                            | Sonderzeichen   |
+| 0101110 | 2E   | 46   | .             | Punkt (Satzende)                                                                                                                                                                                                       | Sonderzeichen   |
+| 0101111 | 2F   | 47   | /             | Schrägstrich                                                                                                                                                                                                           | Sonderzeichen   |
+| 0110000 | 30   | 48   | 0             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110001 | 31   | 49   | 1             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110010 | 32   | 50   | 2             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110011 | 33   | 51   | 3             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110100 | 34   | 52   | 4             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110101 | 35   | 53   | 5             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110110 | 36   | 54   | 6             |                                                                                                                                                                                                                        | Ziffern         |
+| 0110111 | 37   | 55   | 7             |                                                                                                                                                                                                                        | Ziffern         |
+| 0111000 | 38   | 56   | 8             |                                                                                                                                                                                                                        | Ziffern         |
+| 0111001 | 39   | 57   | 9             |                                                                                                                                                                                                                        | Ziffern         |
+| 0111010 | 3A   | 58   | :             | Doppelpunkt                                                                                                                                                                                                            | Sonderzeichen   |
+| 0111011 | 3B   | 59   | ;             | Semikolon                                                                                                                                                                                                              | Sonderzeichen   |
+| 0111100 | 3C   | 60   | <             | Kleiner als                                                                                                                                                                                                            | Sonderzeichen   |
+| 0111101 | 3D   | 61   | =             | Gleichheitszeichen                                                                                                                                                                                                     | Sonderzeichen   |
+| 0111110 | 3E   | 62   | >             | Größer als                                                                                                                                                                                                             | Sonderzeichen   |
+| 0111111 | 3F   | 63   | ?             | Fragezeichen                                                                                                                                                                                                           | Sonderzeichen   |
+| 1000000 | 40   | 64   | @             | at-Zeichen                                                                                                                                                                                                             | Sonderzeichen   |
+| 1000001 | 41   | 65   | A             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000010 | 42   | 66   | B             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000011 | 43   | 67   | C             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000100 | 44   | 68   | D             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000101 | 45   | 69   | E             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000110 | 46   | 70   | F             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1000111 | 47   | 71   | G             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001000 | 48   | 72   | H             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001001 | 49   | 73   | I             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001010 | 4A   | 74   | J             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001011 | 4B   | 75   | K             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001100 | 4C   | 76   | L             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001101 | 4D   | 77   | M             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001110 | 4E   | 78   | N             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1001111 | 4F   | 79   | O             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010000 | 50   | 80   | P             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010001 | 51   | 81   | Q             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010010 | 52   | 82   | R             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010011 | 53   | 83   | S             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010100 | 54   | 84   | T             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010101 | 55   | 85   | U             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010110 | 56   | 86   | V             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1010111 | 57   | 87   | W             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1011000 | 58   | 88   | X             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1011001 | 59   | 89   | Y             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1011010 | 5A   | 90   | Z             |                                                                                                                                                                                                                        | Großbuchstaben  |
+| 1011011 | 5B   | 91   | [             | Linke eckige Klammer                                                                                                                                                                                                   | Sonderzeichen   |
+| 1011100 | 5C   | 92   | \             | Umgekehrter Schrägstrich („Backslash“)                                                                                                                                                                                 | Sonderzeichen   |
+| 1011101 | 5D   | 93   | ]             | Rechte eckige Klammer                                                                                                                                                                                                  | Sonderzeichen   |
+| 1011110 | 5E   | 94   | ^             | Zirkumflex                                                                                                                                                                                                             | Sonderzeichen   |
+| 1011111 | 5F   | 95   | _             | Unterstrich                                                                                                                                                                                                            | Sonderzeichen   |
+| 1100000 | 60   | 96   | `             | Gravis („Backtick“)                                                                                                                                                                                                    | Sonderzeichen   |
+| 1100001 | 61   | 97   | a             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100010 | 62   | 98   | b             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100011 | 63   | 99   | c             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100100 | 64   | 100  | d             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100101 | 65   | 101  | e             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100110 | 66   | 102  | f             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1100111 | 67   | 103  | g             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101000 | 68   | 104  | h             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101001 | 69   | 105  | i             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101010 | 6A   | 106  | j             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101011 | 6B   | 107  | k             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101100 | 6C   | 108  | l             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101101 | 6D   | 109  | m             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101110 | 6E   | 110  | n             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1101111 | 6F   | 111  | o             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110000 | 70   | 112  | p             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110001 | 71   | 113  | q             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110010 | 72   | 114  | r             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110011 | 73   | 115  | s             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110100 | 74   | 116  | t             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110101 | 75   | 117  | u             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110110 | 76   | 118  | v             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1110111 | 77   | 119  | w             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1111000 | 78   | 120  | x             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1111001 | 79   | 121  | y             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1111010 | 7A   | 122  | z             |                                                                                                                                                                                                                        | Kleinbuchstaben |
+| 1111011 | 7B   | 123  | {             | Linke geschweifte Klammer                                                                                                                                                                                              | Sonderzeichen   |
+| 1111100 | 7C   | 124  | |             | Senkrechter Strich („Pipe“)                                                                                                                                                                                            | Sonderzeichen   |
+| 1111101 | 7D   | 125  | }             | Rechte geschweifte Klammer                                                                                                                                                                                             | Sonderzeichen   |
+| 1111110 | 7E   | 126  | ~             | Tilde                                                                                                                                                                                                                  | Sonderzeichen   |
+| 1111111 | 7F   | 127  | DEL           | Löscht ein Zeichen. Da dieses Steuerzeichen aus derselben Ziffer auf allen Positionen besteht, konnte man in Zeiten von Lochstreifen ein anderes Zeichen ungültig gemacht, indem man alle Stellen ausstanzte. (Delete) | St              |
 
-<tbody><tr class="hintergrundfarbe6">
-<th>Dez</th>
-<th>Hex</th>
-<th>Okt</th>
-<th>ASCII
-</th></tr>
-<tr>
-<td><i>32</i></td>
-<td>0x20</td>
-<td>040</td>
-<td>SP
-</td></tr>
-<tr>
-<td><i>33</i></td>
-<td>0x21</td>
-<td>041</td>
-<td>!
-</td></tr>
-<tr>
-<td><i>34</i></td>
-<td>0x22</td>
-<td>042</td>
-<td>"
-</td></tr>
-<tr>
-<td><i>35</i></td>
-<td>0x23</td>
-<td>043</td>
-<td>#
-</td></tr>
-<tr>
-<td><i>36</i></td>
-<td>0x24</td>
-<td>044</td>
-<td>$
-</td></tr>
-<tr>
-<td><i>37</i></td>
-<td>0x25</td>
-<td>045</td>
-<td>%
-</td></tr>
-<tr>
-<td><i>38</i></td>
-<td>0x26</td>
-<td>046</td>
-<td>&amp;
-</td></tr>
-<tr>
-<td><i>39</i></td>
-<td>0x27</td>
-<td>047</td>
-<td>'
-</td></tr>
-<tr>
-<td><i>40</i></td>
-<td>0x28</td>
-<td>050</td>
-<td>(&nbsp;
-</td></tr>
-<tr>
-<td><i>41</i></td>
-<td>0x29</td>
-<td>051</td>
-<td>&nbsp;)
-</td></tr>
-<tr>
-<td><i>42</i></td>
-<td>0x2A</td>
-<td>052</td>
-<td>*
-</td></tr>
-<tr>
-<td><i>43</i></td>
-<td>0x2B</td>
-<td>053</td>
-<td>+
-</td></tr>
-<tr>
-<td><i>44</i></td>
-<td>0x2C</td>
-<td>054</td>
-<td>,
-</td></tr>
-<tr>
-<td><i>45</i></td>
-<td>0x2D</td>
-<td>055</td>
-<td>-
-</td></tr>
-<tr>
-<td><i>46</i></td>
-<td>0x2E</td>
-<td>056</td>
-<td>.
-</td></tr>
-<tr>
-<td><i>47</i></td>
-<td>0x2F</td>
-<td>057</td>
-<td>/
-</td></tr>
-<tr>
-<td><i>48</i></td>
-<td>0x30</td>
-<td>060</td>
-<td>0
-</td></tr>
-<tr>
-<td><i>49</i></td>
-<td>0x31</td>
-<td>061</td>
-<td>1
-</td></tr>
-<tr>
-<td><i>50</i></td>
-<td>0x32</td>
-<td>062</td>
-<td>2
-</td></tr>
-<tr>
-<td><i>51</i></td>
-<td>0x33</td>
-<td>063</td>
-<td>3
-</td></tr>
-<tr>
-<td><i>52</i></td>
-<td>0x34</td>
-<td>064</td>
-<td>4
-</td></tr>
-<tr>
-<td><i>53</i></td>
-<td>0x35</td>
-<td>065</td>
-<td>5
-</td></tr>
-<tr>
-<td><i>54</i></td>
-<td>0x36</td>
-<td>066</td>
-<td>6
-</td></tr>
-<tr>
-<td><i>55</i></td>
-<td>0x37</td>
-<td>067</td>
-<td>7
-</td></tr>
-<tr>
-<td><i>56</i></td>
-<td>0x38</td>
-<td>070</td>
-<td>8
-</td></tr>
-<tr>
-<td><i>57</i></td>
-<td>0x39</td>
-<td>071</td>
-<td>9
-</td></tr>
-<tr>
-<td><i>58</i></td>
-<td>0x3A</td>
-<td>072</td>
-<td>:
-</td></tr>
-<tr>
-<td><i>59</i></td>
-<td>0x3B</td>
-<td>073</td>
-<td>;
-</td></tr>
-<tr>
-<td><i>60</i></td>
-<td>0x3C</td>
-<td>074</td>
-<td>&lt;
-</td></tr>
-<tr>
-<td><i>61</i></td>
-<td>0x3D</td>
-<td>075</td>
-<td>=
-</td></tr>
-<tr>
-<td><i>62</i></td>
-<td>0x3E</td>
-<td>076</td>
-<td>&gt;
-</td></tr>
-<tr>
-<td><i>63</i></td>
-<td>0x3F</td>
-<td>077</td>
-<td>?
-</td></tr></tbody></table>
-</td>
-<td>
-<table class="wikitable">
+#### Links zu ASCII Tabellen
 
-<tbody><tr class="hintergrundfarbe6">
-<th>Dez</th>
-<th>Hex</th>
-<th>Okt</th>
-<th>ASCII
-</th></tr>
-<tr>
-<td><i>64</i></td>
-<td>0x40</td>
-<td>100</td>
-<td>@
-</td></tr>
-<tr>
-<td><i>65</i></td>
-<td>0x41</td>
-<td>101</td>
-<td>A
-</td></tr>
-<tr>
-<td><i>66</i></td>
-<td>0x42</td>
-<td>102</td>
-<td>B
-</td></tr>
-<tr>
-<td><i>67</i></td>
-<td>0x43</td>
-<td>103</td>
-<td>C
-</td></tr>
-<tr>
-<td><i>68</i></td>
-<td>0x44</td>
-<td>104</td>
-<td>D
-</td></tr>
-<tr>
-<td><i>69</i></td>
-<td>0x45</td>
-<td>105</td>
-<td>E
-</td></tr>
-<tr>
-<td><i>70</i></td>
-<td>0x46</td>
-<td>106</td>
-<td>F
-</td></tr>
-<tr>
-<td><i>71</i></td>
-<td>0x47</td>
-<td>107</td>
-<td>G
-</td></tr>
-<tr>
-<td><i>72</i></td>
-<td>0x48</td>
-<td>110</td>
-<td>H
-</td></tr>
-<tr>
-<td><i>73</i></td>
-<td>0x49</td>
-<td>111</td>
-<td>I
-</td></tr>
-<tr>
-<td><i>74</i></td>
-<td>0x4A</td>
-<td>112</td>
-<td>J
-</td></tr>
-<tr>
-<td><i>75</i></td>
-<td>0x4B</td>
-<td>113</td>
-<td>K
-</td></tr>
-<tr>
-<td><i>76</i></td>
-<td>0x4C</td>
-<td>114</td>
-<td>L
-</td></tr>
-<tr>
-<td><i>77</i></td>
-<td>0x4D</td>
-<td>115</td>
-<td>M
-</td></tr>
-<tr>
-<td><i>78</i></td>
-<td>0x4E</td>
-<td>116</td>
-<td>N
-</td></tr>
-<tr>
-<td><i>79</i></td>
-<td>0x4F</td>
-<td>117</td>
-<td>O
-</td></tr>
-<tr>
-<td><i>80</i></td>
-<td>0x50</td>
-<td>120</td>
-<td>P
-</td></tr>
-<tr>
-<td><i>81</i></td>
-<td>0x51</td>
-<td>121</td>
-<td>Q
-</td></tr>
-<tr>
-<td><i>82</i></td>
-<td>0x52</td>
-<td>122</td>
-<td>R
-</td></tr>
-<tr>
-<td><i>83</i></td>
-<td>0x53</td>
-<td>123</td>
-<td>S
-</td></tr>
-<tr>
-<td><i>84</i></td>
-<td>0x54</td>
-<td>124</td>
-<td>T
-</td></tr>
-<tr>
-<td><i>85</i></td>
-<td>0x55</td>
-<td>125</td>
-<td>U
-</td></tr>
-<tr>
-<td><i>86</i></td>
-<td>0x56</td>
-<td>126</td>
-<td>V
-</td></tr>
-<tr>
-<td><i>87</i></td>
-<td>0x57</td>
-<td>127</td>
-<td>W
-</td></tr>
-<tr>
-<td><i>88</i></td>
-<td>0x58</td>
-<td>130</td>
-<td>X
-</td></tr>
-<tr>
-<td><i>89</i></td>
-<td>0x59</td>
-<td>131</td>
-<td>Y
-</td></tr>
-<tr>
-<td><i>90</i></td>
-<td>0x5A</td>
-<td>132</td>
-<td>Z
-</td></tr>
-<tr>
-<td><i>91</i></td>
-<td>0x5B</td>
-<td>133</td>
-<td>[
-</td></tr>
-<tr>
-<td><i>92</i></td>
-<td>0x5C</td>
-<td>134</td>
-<td>\
-</td></tr>
-<tr>
-<td><i>93</i></td>
-<td>0x5D</td>
-<td>135</td>
-<td>]
-</td></tr>
-<tr>
-<td><i>94</i></td>
-<td>0x5E</td>
-<td>136</td>
-<td>^
-</td></tr>
-<tr>
-<td><i>95</i></td>
-<td>0x5F</td>
-<td>137</td>
-<td>_
-</td></tr></tbody></table>
-</td>
-<td>
-<table class="wikitable">
-
-<tbody><tr class="hintergrundfarbe6">
-<th>Dez</th>
-<th>Hex</th>
-<th>Okt</th>
-<th>ASCII
-</th></tr>
-<tr>
-<td><i>96</i></td>
-<td>0x60</td>
-<td>140</td>
-<td>`
-</td></tr>
-<tr>
-<td><i>97</i></td>
-<td>0x61</td>
-<td>141</td>
-<td>a
-</td></tr>
-<tr>
-<td><i>98</i></td>
-<td>0x62</td>
-<td>142</td>
-<td>b
-</td></tr>
-<tr>
-<td><i>99</i></td>
-<td>0x63</td>
-<td>143</td>
-<td>c
-</td></tr>
-<tr>
-<td><i>100</i></td>
-<td>0x64</td>
-<td>144</td>
-<td>d
-</td></tr>
-<tr>
-<td><i>101</i></td>
-<td>0x65</td>
-<td>145</td>
-<td>e
-</td></tr>
-<tr>
-<td><i>102</i></td>
-<td>0x66</td>
-<td>146</td>
-<td>f
-</td></tr>
-<tr>
-<td><i>103</i></td>
-<td>0x67</td>
-<td>147</td>
-<td>g
-</td></tr>
-<tr>
-<td><i>104</i></td>
-<td>0x68</td>
-<td>150</td>
-<td>h
-</td></tr>
-<tr>
-<td><i>105</i></td>
-<td>0x69</td>
-<td>151</td>
-<td>i
-</td></tr>
-<tr>
-<td><i>106</i></td>
-<td>0x6A</td>
-<td>152</td>
-<td>j
-</td></tr>
-<tr>
-<td><i>107</i></td>
-<td>0x6B</td>
-<td>153</td>
-<td>k
-</td></tr>
-<tr>
-<td><i>108</i></td>
-<td>0x6C</td>
-<td>154</td>
-<td>l
-</td></tr>
-<tr>
-<td><i>109</i></td>
-<td>0x6D</td>
-<td>155</td>
-<td>m
-</td></tr>
-<tr>
-<td><i>110</i></td>
-<td>0x6E</td>
-<td>156</td>
-<td>n
-</td></tr>
-<tr>
-<td><i>111</i></td>
-<td>0x6F</td>
-<td>157</td>
-<td>o
-</td></tr>
-<tr>
-<td><i>112</i></td>
-<td>0x70</td>
-<td>160</td>
-<td>p
-</td></tr>
-<tr>
-<td><i>113</i></td>
-<td>0x71</td>
-<td>161</td>
-<td>q
-</td></tr>
-<tr>
-<td><i>114</i></td>
-<td>0x72</td>
-<td>162</td>
-<td>r
-</td></tr>
-<tr>
-<td><i>115</i></td>
-<td>0x73</td>
-<td>163</td>
-<td>s
-</td></tr>
-<tr>
-<td><i>116</i></td>
-<td>0x74</td>
-<td>164</td>
-<td>t
-</td></tr>
-<tr>
-<td><i>117</i></td>
-<td>0x75</td>
-<td>165</td>
-<td>u
-</td></tr>
-<tr>
-<td><i>118</i></td>
-<td>0x76</td>
-<td>166</td>
-<td>v
-</td></tr>
-<tr>
-<td><i>119</i></td>
-<td>0x77</td>
-<td>167</td>
-<td>w
-</td></tr>
-<tr>
-<td><i>120</i></td>
-<td>0x78</td>
-<td>170</td>
-<td>x
-</td></tr>
-<tr>
-<td><i>121</i></td>
-<td>0x79</td>
-<td>171</td>
-<td>y
-</td></tr>
-<tr>
-<td><i>122</i></td>
-<td>0x7A</td>
-<td>172</td>
-<td>z
-</td></tr>
-<tr>
-<td><i>123</i></td>
-<td>0x7B</td>
-<td>173</td>
-<td>{
-</td></tr>
-<tr>
-<td><i>124</i></td>
-<td>0x7C</td>
-<td>174</td>
-<td>|
-</td></tr>
-<tr>
-<td><i>125</i></td>
-<td>0x7D</td>
-<td>175</td>
-<td>}
-</td></tr>
-<tr>
-<td><i>126</i></td>
-<td>0x7E</td>
-<td>176</td>
-<td>~
-</td></tr>
-<tr>
-<td><i>127</i></td>
-<td>0x7F</td>
-<td>177</td>
-<td>DEL
-</td></tr></tbody></table>
-</td></tr></tbody></table>
+https://www.ionos.de/digitalguide/server/knowhow/ascii-american-standard-code-for-information-interchange/
+https://www.torsten-horn.de/techdocs/ascii.htm
