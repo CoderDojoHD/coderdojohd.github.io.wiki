@@ -1,9 +1,8 @@
-===  Liste der Mentoren ===
+===  Liste der Mentoren (muss überarbeitet werden) ===
 * Stefan Mayer
 * Nicolas Weber
 * David Kirk
 * Kevin Feuer
-* Torsten Dangel
 * ... (bitte hier weitere Namen eintragen)
 
 === Tabelle der Zuordnungen von Themen zu Mentoren ===
