@@ -13,7 +13,7 @@
 !  Co-Mentor 
 !  Wer kann das auch noch
 |-
-|  Scratch         || <offen> || <offen> || eigentlich alle
+|  Scratch         || ???         || ???       || eigentlich alle
 |-
 |  HTML            || ???         || ???       || ???
 |-
